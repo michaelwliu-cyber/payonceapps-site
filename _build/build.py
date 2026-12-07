@@ -67,7 +67,7 @@ FOOTER = f'''<footer class="site-footer"><div class="wrap">
     <div><h4>Help</h4><a href="/lifetimescan/support/">Support &amp; FAQ</a><a href="mailto:support@payonceapps.app">support@payonceapps.app</a></div>
     <div><h4>Legal</h4><a href="/lifetimescan/privacy/">Privacy policy</a><a href="/lifetimescan/terms/">Terms of use</a></div>
   </div>
-  <div class="bottom"><span>© 2026 PayOnce Apps · Michael Wijaya</span><span>Made for people who are tired of subscriptions.</span></div>
+  <div class="bottom"><span>© 2026 PayOnce Apps</span><span>Made for people who are tired of subscriptions.</span></div>
 </div></footer>'''
 
 def page(path, title, desc, body):
