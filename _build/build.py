@@ -194,7 +194,7 @@ product = f'''
       <ul>{lis(['Tables from PDFs to Excel (.xlsx) and CSV','Editable Word documents','Searchable PDFs you can copy text from','JPG, PNG and PowerPoint export'])}</ul></div>
   </div>
   <div class="feature">
-    <div class="f-art"><div class="paper"><div class="ln w60"></div><div class="ln"></div><div class="ln w80"></div><div class="ln hl"></div><div class="ln w60"></div><div class="sig">M. Wijaya</div></div>
+    <div class="f-art"><div class="paper"><div class="ln w60"></div><div class="ln"></div><div class="ln w80"></div><div class="ln hl"></div><div class="ln w60"></div><div class="sig">J. Carter</div></div>
       <div class="lock-badge">{ic('lock')}Password protected</div></div>
     <div><span class="kicker" style="color:var(--teal);font-weight:800">EDIT &amp; SECURE</span>
       <h3>Sign, merge, compress and lock your PDFs</h3>
